@@ -1,0 +1,58 @@
+# FastAPI and server
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+
+# Database
+sqlalchemy==2.0.25
+asyncpg==0.29.0
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# Validation
+pydantic==2.6.1
+pydantic-settings==2.1.0
+email-validator==2.1.0.post1
+
+# Redis and background tasks
+redis==5.0.1
+celery==5.3.6
+flower==2.0.1
+
+# AI
+openai==1.12.0
+anthropic==0.18.1
+tiktoken==0.6.0
+
+# File handling
+filetype==1.2.0
+aiofiles==23.2.1
+boto3==1.34.34
+
+# Audio processing with Vosk
+vosk==0.3.45
+pydub==0.25.1
+
+# HTTP client
+httpx==0.26.0
+aiohttp==3.9.3
+
+# Utilities
+python-dotenv==1.0.1
+tenacity==8.2.3
+structlog==24.1.0
+
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.5
+pytest-cov==4.1.0
+factory-boy==3.3.0
+
+# Development
+black==24.1.1
+ruff==0.2.1
+mypy==1.8.0
+pre-commit==3.6.0
